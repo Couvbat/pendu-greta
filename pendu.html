@@ -5910,10 +5910,13 @@
 </g>
 </svg>
 
-    <div id="lettres"></div>
+    <div class="lettres-container">
+        <div class="lettres-title">Lettres utilisées :</div>
+        <div id="lettres"></div>
+    </div>
     <div class="recherche">
-        <label for="letter">Saisir une lettre</label>
-        <input type="text" name="letter" id="letter">
+        <label for="letter">Saisir une lettre :</label>
+        <input type="text" name="letter" id="letter" maxlength="1" autofocus>
     </div>
     <script src="pendu.js"></script>
 </body>
